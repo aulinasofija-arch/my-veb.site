@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BOOKS — Твій світ історій</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff8fb;
+  color: #40313a;
+}
+header {
+  background: #f6dce8;
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.logo { font-size: 28px; font-weight: bold; letter-spacing: 3px; }
+nav a {
+  color: #493642;
+  text-decoration: none;
+  margin: 8px;
+  font-size: 14px;
+}
+.hero {
+  text-align: center;
+  padding: 85px 20px;
+  background: linear-gradient(135deg,#f9e6ee,#fff7fa);
+}
+.hero h1 { font-size: 48px; margin: 0 0 15px; }
+.hero p { font-size: 18px; line-height: 1.7; }
+.button {
+  display: inline-block;
+  background: #bd7898;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  margin-top: 15px;
+}
+section { padding: 55px 8%; }
+h2 { text-align: center; font-size: 30px; }
+.intro { text-align: center; line-height: 1.7; }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(190px,1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 4px 18px #ead8e1;
+}
+.card h3 { color: #a45f80; }
+.card p { line-height: 1.6; }
+.genre { background: #f9e8ef; }
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #f2dce7;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">BOOKS.</div>
+  <nav>
+    <a href="#home">Головна</a>
+    <a href="#popular">Популярні книги</a>
+    <a href="#genres">Жанри</a>
+    <a href="#about">Про сайт</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <h1>Твій світ історій</h1>
+  <p>Відкривай нові книги, знаходь улюблені історії<br>
+  та поринай у світ читання разом із BOOKS.</p>
+  <a class="button" href="#popular">Відкрити бібліотеку</a>
+</section>
+
+<section id="popular">
+  <h2>Популярні книги</h2>
+  <p class="intro">Історії, які варто додати до свого списку читання.</p>
+  <div class="cards">
+    <div class="card">
+      <h3>Маленький принц</h3>
+      <p>Антуан де Сент-Екзюпері</p>
+      <p>Зворушлива історія про дружбу, любов і важливі життєві цінності.</p>
+    </div>
+    <div class="card">
+      <h3>Гаррі Поттер</h3>
+      <p>Джоан Ролінґ</p>
+      <p>Захоплива історія про магію, дружбу та пригоди.</p>
+    </div>
+    <div class="card">
+      <h3>Аліса в Країні див</h3>
+      <p>Льюїс Керрол</p>
+      <p>Фантастична подорож у незвичайний світ.</p>
+    </div>
+    <div class="card">
+      <h3>Поліанна</h3>
+      <p>Елінор Портер</p>
+      <p>Історія про оптимізм і вміння знаходити радість.</p>
+    </div>
+  </div>
+</section>
+
+<section class="genre" id="genres">
+  <h2>Обирай свій жанр</h2>
+  <div class="cards">
+    <div class="card"><h3>Фентезі</h3><p>Магія, пригоди та фантастичні світи.</p></div>
+    <div class="card"><h3>Детективи</h3><p>Таємниці, загадки та несподівані розв'язки.</p></div>
+    <div class="card"><h3>Романтика</h3><p>Історії про почуття та стосунки.</p></div>
+    <div class="card"><h3>Пригоди</h3><p>Подорожі, відкриття та цікаві події.</p></div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>Про BOOKS</h2>
+  <p class="intro">
+    BOOKS — це невеликий книжковий простір для тих,
+    хто любить читати та відкривати нові історії.
+    Тут можна познайомитися з популярними книгами,
+    дізнатися про різні жанри та знайти натхнення для читання.
+  </p>
+</section>
+</main>
+
+<footer>
+  <p>BOOKS © 2026 | Твій світ історій</p>
+</footer>
+
+</body>
+</html>
